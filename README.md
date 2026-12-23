@@ -2,7 +2,7 @@
 
 Profissional com mais de dez anos de experiência em tecnologia e educação, com atuação em ciência de dados desde 2021, inteligência artificial aplicada e gestão de produtos. Antes disso, já atuava com bancos de dados como DBA desde 2007. Pós-graduado em Inteligência Artificial e Aprendizado de Máquina (PUC Minas) e MBA em Data Analytics e BI.
 
-- Na Escola DNC, formei mais de 5 mil alunos em Python, SQL, Power BI e Machine Learning e, em Operações/CX, criei queries e dashboards que ajudaram a recuperar mais de 500 alunos em risco de evasão.
+- Na Escola DNC, formei mais de 5 mil alunos em Python, SQL, Power BI e Machine Learning e, em Operações/CX, criei queries e dashboards que ajudaram a recuperar mais de  150 alunos em risco de evasão.
 - Consultoria em ciência de dados para a Ambev e atuação como Diretor de Desenvolvimento de Produtos na Clube Delivery.
 - Stack: Python, SQL, PostgreSQL, Power BI, Metabase, FastAPI, Docker, AWS Lambda e n8n.
 
